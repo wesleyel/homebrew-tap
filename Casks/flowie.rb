@@ -18,13 +18,6 @@ cask "flowie" do
 
   app "Flowie.app"
 
-  # The release zip is ad-hoc signed and not notarized; without this Gatekeeper
-  # blocks the first launch.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Flowie.app"]
-  end
-
   zap trash: [
     "~/Library/Application Support/Flowie",
     "~/Library/Saved Application State/flowie.spokey.cn.savedState",
