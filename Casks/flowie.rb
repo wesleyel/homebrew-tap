@@ -1,8 +1,8 @@
 # version/sha256 are written by wesleyel/flowie on each release, release candidates included
 # (the newest version only); see docs/release-automation.md.
 cask "flowie" do
-  version "1.1.3"
-  sha256 "69e82cdf30c46fbbec76cfc5954b99113386962447ff4c5e148b837937607d59"
+  version "1.1.4"
+  sha256 "233ca87daacf857b8e22d0347e07719ab84e02e5500718edb7eb4235139a37e8"
 
   url "https://github.com/wesleyel/flowie/releases/download/v#{version}/Flowie-#{version}-macos.zip"
   name "Flowie"
