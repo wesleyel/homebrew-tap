@@ -2,7 +2,7 @@
 # (the newest version only); see docs/release-automation.md.
 cask "flowie" do
   version "1.1.9"
-  sha256 "894dd250acc7bf153ac91a2c991a07dbd86cb43b2b4d7ad96118b8112a1c65d0"
+  sha256 "d0a3459547ce72901c058521ff1ef0ea6da1390755847f55cc7c28f732a7185d"
 
   url "https://github.com/wesleyel/flowie/releases/download/v#{version}/Flowie-#{version}-macos.zip"
   name "Flowie"
