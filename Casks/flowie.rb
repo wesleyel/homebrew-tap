@@ -7,7 +7,7 @@ cask "flowie" do
   url "https://github.com/wesleyel/flowie/releases/download/v#{version}/Flowie-#{version}-macos.zip"
   name "Flowie"
   desc "Keyboard-first outliner with zoomable bullets, math and local storage"
-  homepage "https://wesleyel.github.io/flowie/"
+  homepage "https://flowie.org/"
 
   livecheck do
     url :url
